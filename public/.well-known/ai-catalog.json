@@ -1,0 +1,47 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "doanson44.github.io",
+    "identifier": "doanson44.github.io",
+    "documentationUrl": "https://doanson44.github.io/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:doanson44.github.io:skill:site-overview",
+      "displayName": "Site Overview",
+      "type": "text/markdown",
+      "url": "https://doanson44.github.io/.well-known/agent-skills/site-overview/SKILL.md",
+      "description": "Describes the website architecture, hash routes, public capabilities, and operational boundaries.",
+      "representativeQueries": [
+        "What features and routes are available on doanson44.github.io?",
+        "Explain the architecture and runtime limitations of this website.",
+        "Can an agent call a server-side API on this site?"
+      ]
+    },
+    {
+      "identifier": "urn:air:doanson44.github.io:skill:developer-tools",
+      "displayName": "Developer Tools Guide",
+      "type": "text/markdown",
+      "url": "https://doanson44.github.io/.well-known/agent-skills/developer-tools/SKILL.md",
+      "description": "Explains safe use of the browser-based Markdown, JSON, JWT, and Base64 utilities.",
+      "representativeQueries": [
+        "How do I use the JSON and Markdown tools on this website?",
+        "Does decoding a JWT verify its signature?",
+        "Is Base64 suitable for encrypting secrets?"
+      ]
+    },
+    {
+      "identifier": "urn:air:doanson44.github.io:skill:market-data-playground",
+      "displayName": "Market Data Playground",
+      "type": "text/markdown",
+      "url": "https://doanson44.github.io/.well-known/agent-skills/market-data-playground/SKILL.md",
+      "description": "Documents the CafeF stock and MEXC Futures integrations, browser-rendered JSON price routes, Rust technical analysis, and data/trading limitations.",
+      "representativeQueries": [
+        "How do I retrieve JSON market data for BTC using the coin price page?",
+        "How do I retrieve JSON price and daily analysis for a Vietnam stock such as VNM?",
+        "Does the stock price page support 4-hour candles?",
+        "Can an external agent call the hash-based JSON page as a REST API?"
+      ]
+    }
+  ]
+}

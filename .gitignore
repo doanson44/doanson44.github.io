@@ -1,0 +1,25 @@
+# Build artifacts
+/target/
+/dist/
+/styles/tailwind.generated.css
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Trunk
+/.trunk/
+/.vs
+
+# Node
+node_modules/
+package-lock.json
+
+# Local redaction rules (contains personal data, never commit)
+replace.txt
